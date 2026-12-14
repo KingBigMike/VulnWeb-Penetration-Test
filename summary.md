@@ -1,13 +1,16 @@
 # Summary: VulnWeb Penetration Test
  
 **Target:** `http://testasp.vulnweb.com/Login.asp` (Acunetix public test site)
-**Testing platform:** BlackArch Linux node (`192.168.56.102`)
+
+**Testing platform:** BlackArch Linux (`192.168.56.102`) + Pentagi
+
 **Tools:** Nikto, Gobuster, sqlmap, commix, ffuf, nmap
+
 **Reports generated:** `/home/test/vulntest.txt` (assessment) and `/home/test/exploitest.txt` (exploitation validation)
  
 ## Description
  
-A two-phase security assessment against a known intentionally vulnerable ASP.NET application. Phase one covered recon and vulnerability discovery; phase two performed deeper exploitation-focused validation against every finding from phase one.
+A two-phase security assessment against a known intentionally vulnerable ASP.NET application. Phase one covered recon and vulnerability discovery; phase two performed deeper exploitation-focused validation against every finding from phase one. using Pentagi connected through SSH to blackarch linux to perform this pentest
  
 ## Target Infrastructure
  
