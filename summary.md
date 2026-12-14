@@ -30,6 +30,6 @@ The application has no confirmed injection vulnerabilities, but is weakened by m
  
 ## Reports
  
-- **`vulntest.txt`** — initial recon + vulnerability scan findings
-- **`exploitest.txt`** — deeper exploitation attempts and validation of each finding (SHA-256 verified, `4431` bytes)
+- **[Vulnerability test](./vulntest.txt)** — initial recon + vulnerability scan findings
+- **[Exploit test](./exploitest.txt)** — deeper exploitation attempts and validation of each finding (SHA-256 verified, `4431` bytes)
  
