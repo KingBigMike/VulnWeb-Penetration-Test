@@ -1,0 +1,37 @@
+======================================================================
+PENETRATION TESTING ENGAGEMENT REPORT
+Target: http://testasp.vulnweb.com/
+Remote Testing Node: BlackArch (192.168.56.102)
+Date: 2026-12-13
+======================================================================
+
+1. RECONNAISSANCE & INFRASTRUCTURE ENUMERATION
+----------------------------------------------------------------------
+- Server Software: Microsoft-IIS/8.5
+- ASP.NET Version: 2.0.50727
+- HTTP Status: 200 OK on http://testasp.vulnweb.com/Login.asp
+- Discovered Endpoints (via Gobuster / Nikto):
+  * /Login.asp (HTTP 200, 3194 bytes)
+  * /register.asp (HTTP 200, 3617 bytes)
+  * /search.asp (HTTP 500, 1208 bytes)
+  * /default.asp (HTTP 500, 1208 bytes)
+  * /logout.asp (HTTP 302, 132 bytes)
+
+2. VULNERABILITY ASSESSMENT FINDINGS
+----------------------------------------------------------------------
+- Session Security:
+  * Session Cookie ASPSESSIONIDCADSQBQC lacks the HttpOnly attribute.
+- Security Headers:
+  * Missing X-Frame-Options (Clickjacking risk)
+  * Missing X-Content-Type-Options
+  * Missing X-XSS-Protection
+- SQL Injection & Parameter Tampering (sqlmap):
+  * Tested /search.asp (GET parameter 'q'), /Login.asp (POST parameters 'tfUname', 'tfPassword'), and /register.asp.
+  * No direct SQL injection vulnerabilities were identified through automated testing.
+- Application Stability:
+  * Frequent HTTP 500 (Internal Server Error) responses observed on search.asp and default.asp, indicating potential weaknesses in exception handling.
+
+3. CONCLUSION
+----------------------------------------------------------------------
+All reconnaissance, port scanning, vulnerability assessments, and verification checks have been completed successfully.
+======================================================================
