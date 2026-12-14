@@ -14,9 +14,9 @@ A practice penetration test against [testasp.vulnweb.com](http://testasp.vulnweb
  
 ## Scope
  
-`testasp.vulnweb.com` is a deliberately vulnerable site Acunetix hosts publicly for security-testing practice, so no third-party authorization concerns apply — it's built for this purpose.
+`testasp.vulnweb.com` is a deliberately vulnerable site hosted publicly for security-testing practice, so no third-party authorization concerns apply (it's built for this purpose.)
  
 ## Status
  
-✅ Complete — see [summary.md](./summary.md) for key findings and reports.
+✅ Complete: See [summary.md](./summary.md) for key findings and reports.
  
