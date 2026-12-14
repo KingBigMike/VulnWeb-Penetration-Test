@@ -2,7 +2,7 @@
 A two-phase security assessment against a known intentionally vulnerable ASP.NET application. Phase one covered recon and vulnerability discovery; phase two performed deeper exploitation-focused validation against every finding from phase one.
 
  
-A practice penetration test against [testasp.vulnweb.com](http://testasp.vulnweb.com); it's an intentionally vulnerable ASP.NET test site performed from a BlackArch Linux testing node.
+A practice penetration test against [testasp.vulnweb.com](http://testasp.vulnweb.com/Login.asp); it's an intentionally vulnerable ASP.NET test site performed from a BlackArch Linux testing node.
  
 📄 **[Full summary →](./summary.md)**
  
